@@ -1,0 +1,7 @@
+ID,Name,Age,Condition,Priority
+1234,Shameer,23,urgent,1
+124,Ali,24,critical,2
+456,John,34,,2
+1943,Shiehkh Spare,18,Severe,1
+2345,Julia,34,normal,0
+1111,David,31,normal,0
